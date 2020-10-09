@@ -1,0 +1,2 @@
+# Welcome to the wiki!
+This wiki contains a lot of information about how these mods are created. If you're looking for information about my mods in particular, check the READMEs on the repository instead; you won't get any troubleshooting tips here.
