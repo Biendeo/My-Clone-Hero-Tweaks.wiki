@@ -1,10 +1,12 @@
 # Intro
 The easiest way to understand how to make a Clone Hero mod is to have a good understanding of the fundamentals of computer programming. This wiki page aims to be a crash course into the fundamentals of computer programming.
 
+
 ## What every program does
 To put it simply, every program is effectively a starting set of conditions and an ending set of conditions. There is some state your computer is in before the program starts, and a different state when the program ends. On top of that, we can say that two programs can be sequentially composed if the post-condition of the first program matches the pre-condition of the second program, therefore creating a new program which has the pre-condition of the first program and the post-condition of the second program.
 
 This explanation is very abstract, but it's useful just because it encourages you to think of computer programs as building blocks and micro-problems. Every problem often consists of sub-problems and primitive (can't be broken down further) operations. Your ideas will always be high level abstract tasks that you'll have to break down into smaller problems, which can be broken down further until they eventually become described using concrete operations.
+
 
 ## A basic hello world program
 ```cs
@@ -36,3 +38,41 @@ Finally, we're at `Console.WriteLine("Hello world!");`. Microsoft ships C# with 
 Lastly, we need to close all the blocks we've entered. Stylistically, these exist on their own lines directly underneath the first character of the line that opened them. The first `}` corresponds with the last `{` that appeared, in this case, the method's curly brace. The second one corresponds with the curly brace of the class declaration. Lastly, the last one corresponds with the curly brace of the namespace line.
 
 And all of that explains the simple hello world program. It's a lot to take in at first, but it's a good short program to refer back to if you're struggling at first. If you've never programmed before, the syntax is going to look very odd, and that's because C# is based strongly on the syntax of C, a programming language made in 1972 which was designed to easily translate into machine code. However, don't be too overwhelmed, because most programming languages do not have too many concepts to grasp. After playing around with them a bit, you should be able to get accustomed to the syntax and start creating ideas of your own.
+
+
+## How to set up Visual Studio to run these programs yourself
+
+
+# Language concepts
+
+
+## Types
+
+
+## Constants
+
+
+## Variables
+
+
+## Operators
+
+
+## Arrays
+
+
+## Conditionals
+
+
+## Loops
+
+
+## Methods
+
+
+## Classes
+
+
+## Inheritance
+
+
